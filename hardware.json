@@ -1,0 +1,43 @@
+{
+  "serial_rx": 3,
+  "serial_tx": 1,
+  "radio_sck": 18,
+  "radio_mosi": 23,
+  "radio_miso": 34,
+  "radio_nss": 5,
+  "radio_rst": 14,
+  "radio_dio1": 35,
+  "radio_busy": 36,
+  "power_txen": 15,
+  "power_rxen": 2,
+  "power_min": 0,
+  "power_high": 3,
+  "power_max": 3,
+  "power_default": 2,
+  "power_control": 0,
+  "power_values": [
+    -10,
+    -6,
+    -3,
+    1
+  ],
+  "power_lna_gain": 12,
+  "i2c_sda": 21,
+  "i2c_scl": 22,
+  "vbat": 39,
+  "vbat_scale": 110,
+  "button": 0,
+  "led": 12,
+  "pwm_outputs": [
+    32,
+    33,
+    25,
+    26,
+    27,
+    13,
+    4,
+    9,
+    10,
+    19
+  ]
+}

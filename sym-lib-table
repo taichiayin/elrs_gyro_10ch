@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "elrs_gyro_10ch")(type "KiCad")(uri "${KIPRJMOD}/elrs_gyro_10ch_sym.kicad_sym")(options "")(descr "Project-local schematic symbols for 0-warning ERC"))
+)
